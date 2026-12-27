@@ -10,4 +10,8 @@ Downloads for Zenith Umbra, the request site for your media server.
 
 Umbra checks this page for new versions and updates itself from its admin page.
 
+## Credits
+
+Created by glitch: idea, features, design direction and technical direction, including the choice of languages and frameworks. Code written with Claude, an AI by Anthropic.
+
 Source code is not published here. Copyright glitchthekillah. All rights reserved.
